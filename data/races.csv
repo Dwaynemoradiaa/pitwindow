@@ -1,0 +1,241 @@
+date,track,distance,driver,laps,stops
+2019-03-31,Bahrain,57,hamilton,57,13 34
+2019-03-31,Bahrain,57,bottas,57,12 37
+2019-03-31,Bahrain,57,leclerc,57,13 36
+2019-03-31,Bahrain,57,max_verstappen,57,11 32
+2019-03-31,Bahrain,57,vettel,57,14 35 38
+2019-03-31,Bahrain,57,norris,57,10 34
+2019-03-31,Bahrain,57,raikkonen,57,9 33
+2019-03-31,Bahrain,57,gasly,57,9 39
+2019-03-31,Bahrain,57,albon,57,9 25
+2019-03-31,Bahrain,57,perez,57,8 33
+2019-03-31,Bahrain,57,giovinazzi,57,16 40
+2019-03-31,Bahrain,57,kvyat,56,12 38
+2019-03-31,Bahrain,57,kevin_magnussen,56,10 38
+2019-03-31,Bahrain,57,stroll,56,1 23
+2019-03-31,Bahrain,57,russell,56,12 26
+2019-03-31,Bahrain,57,kubica,55,11 27
+2019-03-31,Bahrain,57,hulkenberg,53,12 32
+2019-03-31,Bahrain,57,ricciardo,53,24
+2019-03-31,Bahrain,57,sainz,53,4 24 40
+2019-03-31,Bahrain,57,grosjean,16,1
+2019-08-04,Hungary,70,hamilton,70,31 48
+2019-08-04,Hungary,70,max_verstappen,70,25 67
+2019-08-04,Hungary,70,vettel,70,39
+2019-08-04,Hungary,70,leclerc,70,27
+2019-08-04,Hungary,70,sainz,69,29
+2019-08-04,Hungary,70,gasly,69,28
+2019-08-04,Hungary,70,raikkonen,69,29
+2019-08-04,Hungary,70,bottas,69,5 46
+2019-08-04,Hungary,70,norris,69,28
+2019-08-04,Hungary,70,albon,69,28
+2019-08-04,Hungary,70,perez,69,18
+2019-08-04,Hungary,70,hulkenberg,69,36
+2019-08-04,Hungary,70,kevin_magnussen,69,38
+2019-08-04,Hungary,70,ricciardo,69,46
+2019-08-04,Hungary,70,kvyat,68,21
+2019-08-04,Hungary,70,russell,68,16
+2019-08-04,Hungary,70,stroll,68,16 50
+2019-08-04,Hungary,70,giovinazzi,68,15
+2019-08-04,Hungary,70,kubica,67,18
+2019-08-04,Hungary,70,grosjean,49,19
+2020-07-19,Hungary,70,hamilton,70,3 37 66
+2020-07-19,Hungary,70,max_verstappen,70,4 36
+2020-07-19,Hungary,70,bottas,70,2 33 49
+2020-07-19,Hungary,70,stroll,70,3 35 52
+2020-07-19,Hungary,70,albon,70,3 34
+2020-07-19,Hungary,70,vettel,69,3 29
+2020-07-19,Hungary,70,perez,69,3 35
+2020-07-19,Hungary,70,ricciardo,69,4 43
+2020-07-19,Hungary,70,sainz,69,3 40
+2020-07-19,Hungary,70,kevin_magnussen,69,35
+2020-07-19,Hungary,70,leclerc,69,2 20
+2020-07-19,Hungary,70,kvyat,69,1 18
+2020-07-19,Hungary,70,norris,69,4 35
+2020-07-19,Hungary,70,ocon,69,4 31
+2020-07-19,Hungary,70,raikkonen,69,3 33
+2020-07-19,Hungary,70,grosjean,69,34
+2020-07-19,Hungary,70,giovinazzi,69,4 20 40
+2020-07-19,Hungary,70,russell,69,4 19 50
+2020-07-19,Hungary,70,latifi,65,3 4 31 39 52
+2020-07-19,Hungary,70,gasly,15,3
+2020-11-29,Bahrain,57,hamilton,57,1 19 35
+2020-11-29,Bahrain,57,max_verstappen,57,1 20 34 46
+2020-11-29,Bahrain,57,albon,57,1 19 34
+2020-11-29,Bahrain,57,norris,57,1 18 38
+2020-11-29,Bahrain,57,sainz,57,1 21 39
+2020-11-29,Bahrain,57,gasly,57,1 25
+2020-11-29,Bahrain,57,ricciardo,57,1 16 36
+2020-11-29,Bahrain,57,bottas,57,1 4 25 38
+2020-11-29,Bahrain,57,ocon,57,1 17 34
+2020-11-29,Bahrain,57,leclerc,56,1 23 40
+2020-11-29,Bahrain,57,kvyat,56,1 17 33
+2020-11-29,Bahrain,57,russell,56,1 20 39
+2020-11-29,Bahrain,57,vettel,56,1 20 39
+2020-11-29,Bahrain,57,latifi,56,1 21 37
+2020-11-29,Bahrain,57,raikkonen,56,1 17 40
+2020-11-29,Bahrain,57,giovinazzi,56,1 20 53
+2020-11-29,Bahrain,57,kevin_magnussen,56,1 3 27 53
+2020-11-29,Bahrain,57,perez,53,1 20 36
+2020-11-29,Bahrain,57,stroll,2,1
+2020-11-29,Bahrain,57,grosjean,0,
+2021-03-28,Bahrain,57,hamilton,56,13 28
+2021-03-28,Bahrain,57,max_verstappen,56,17 39
+2021-03-28,Bahrain,57,bottas,56,16 30 54
+2021-03-28,Bahrain,57,norris,56,12 33
+2021-03-28,Bahrain,57,perez,56,2 19 38
+2021-03-28,Bahrain,57,leclerc,56,12 32
+2021-03-28,Bahrain,57,ricciardo,56,13 32
+2021-03-28,Bahrain,57,sainz,56,15 37
+2021-03-28,Bahrain,57,tsunoda,56,15 33
+2021-03-28,Bahrain,57,stroll,56,12 28
+2021-03-28,Bahrain,57,raikkonen,56,13 29
+2021-03-28,Bahrain,57,giovinazzi,55,12 30
+2021-03-28,Bahrain,57,ocon,55,13 31
+2021-03-28,Bahrain,57,russell,55,13 36
+2021-03-28,Bahrain,57,vettel,55,24
+2021-03-28,Bahrain,57,mick_schumacher,55,14 33
+2021-03-28,Bahrain,57,gasly,52,4 19 39
+2021-03-28,Bahrain,57,latifi,51,14 32
+2021-03-28,Bahrain,57,alonso,32,11 29
+2021-03-28,Bahrain,57,mazepin,0,
+2021-08-01,Hungary,70,ocon,70,2 3 37
+2021-08-01,Hungary,70,hamilton,70,2 4 19 47
+2021-08-01,Hungary,70,sainz,70,2 3 32
+2021-08-01,Hungary,70,alonso,70,2 3 39
+2021-08-01,Hungary,70,gasly,70,2 3 30 68
+2021-08-01,Hungary,70,tsunoda,70,2 3 22
+2021-08-01,Hungary,70,latifi,70,2 3 23
+2021-08-01,Hungary,70,russell,70,2 3 21
+2021-08-01,Hungary,70,max_verstappen,70,1 2 3 20 40
+2021-08-01,Hungary,70,raikkonen,69,2 3 15 53
+2021-08-01,Hungary,70,ricciardo,69,2 3 20
+2021-08-01,Hungary,70,mick_schumacher,69,2 3 34
+2021-08-01,Hungary,70,giovinazzi,69,1 2 3 11 33
+2021-08-01,Hungary,70,mazepin,3,1 2
+2021-08-01,Hungary,70,norris,2,1
+2021-08-01,Hungary,70,bottas,0,
+2021-08-01,Hungary,70,perez,0,
+2021-08-01,Hungary,70,leclerc,0,
+2021-08-01,Hungary,70,stroll,0,
+2021-08-01,Hungary,70,vettel,70,2 3 36
+2022-03-20,Bahrain,57,leclerc,57,15 31 46
+2022-03-20,Bahrain,57,sainz,57,14 33 44
+2022-03-20,Bahrain,57,hamilton,57,11 27 44
+2022-03-20,Bahrain,57,russell,57,15 33 45
+2022-03-20,Bahrain,57,kevin_magnussen,57,14 34 46
+2022-03-20,Bahrain,57,bottas,57,14 36 45
+2022-03-20,Bahrain,57,ocon,57,14 30 43
+2022-03-20,Bahrain,57,tsunoda,57,15 29 44
+2022-03-20,Bahrain,57,alonso,57,11 25 42
+2022-03-20,Bahrain,57,zhou,57,15 37 45
+2022-03-20,Bahrain,57,mick_schumacher,57,12 35
+2022-03-20,Bahrain,57,stroll,57,18 38 45
+2022-03-20,Bahrain,57,albon,57,13 35 46
+2022-03-20,Bahrain,57,ricciardo,57,17 33 44
+2022-03-20,Bahrain,57,norris,57,24 41 45
+2022-03-20,Bahrain,57,latifi,57,14 32 45
+2022-03-20,Bahrain,57,hulkenberg,57,19 37 44
+2022-03-20,Bahrain,57,perez,56,15 33 43
+2022-03-20,Bahrain,57,max_verstappen,54,14 30 43
+2022-03-20,Bahrain,57,gasly,44,14 32
+2022-07-31,Hungary,70,max_verstappen,70,16 38
+2022-07-31,Hungary,70,hamilton,70,19 51
+2022-07-31,Hungary,70,russell,70,16 39
+2022-07-31,Hungary,70,sainz,70,17 47
+2022-07-31,Hungary,70,perez,70,18 42
+2022-07-31,Hungary,70,leclerc,70,21 39 54
+2022-07-31,Hungary,70,norris,70,14 42
+2022-07-31,Hungary,70,alonso,69,21
+2022-07-31,Hungary,70,ocon,69,23
+2022-07-31,Hungary,70,vettel,69,15 46
+2022-07-31,Hungary,70,stroll,69,14 46
+2022-07-31,Hungary,70,gasly,69,16 46
+2022-07-31,Hungary,70,zhou,69,27 51
+2022-07-31,Hungary,70,mick_schumacher,69,21 41
+2022-07-31,Hungary,70,ricciardo,69,15 46
+2022-07-31,Hungary,70,kevin_magnussen,69,6 35 67
+2022-07-31,Hungary,70,albon,69,2 21 40
+2022-07-31,Hungary,70,latifi,69,18 39 56
+2022-07-31,Hungary,70,tsunoda,68,13 33 51
+2022-07-31,Hungary,70,bottas,65,26
+2023-03-05,Bahrain,57,max_verstappen,57,14 36
+2023-03-05,Bahrain,57,perez,57,17 34
+2023-03-05,Bahrain,57,alonso,57,14 34
+2023-03-05,Bahrain,57,sainz,57,13 31
+2023-03-05,Bahrain,57,hamilton,57,12 30
+2023-03-05,Bahrain,57,stroll,57,15 30
+2023-03-05,Bahrain,57,russell,57,13 31
+2023-03-05,Bahrain,57,bottas,57,11 29
+2023-03-05,Bahrain,57,gasly,57,9 25 40
+2023-03-05,Bahrain,57,albon,57,11 26 40
+2023-03-05,Bahrain,57,tsunoda,57,10 26 40
+2023-03-05,Bahrain,57,sargeant,56,12 30 40
+2023-03-05,Bahrain,57,kevin_magnussen,56,15 29 40
+2023-03-05,Bahrain,57,de_vries,56,11 27
+2023-03-05,Bahrain,57,hulkenberg,56,11 26 40
+2023-03-05,Bahrain,57,zhou,56,12 32 54
+2023-03-05,Bahrain,57,norris,55,10 17 27 37 47 54
+2023-03-05,Bahrain,57,ocon,41,12 15 32
+2023-03-05,Bahrain,57,leclerc,39,13 33
+2023-03-05,Bahrain,57,piastri,13,
+2023-07-23,Hungary,70,max_verstappen,70,23 51
+2023-07-23,Hungary,70,norris,70,17 44
+2023-07-23,Hungary,70,perez,70,24 42
+2023-07-23,Hungary,70,hamilton,70,16 49
+2023-07-23,Hungary,70,piastri,70,18 42
+2023-07-23,Hungary,70,russell,70,28 46
+2023-07-23,Hungary,70,leclerc,70,17 43
+2023-07-23,Hungary,70,sainz,70,15 44
+2023-07-23,Hungary,70,alonso,70,20 43
+2023-07-23,Hungary,70,stroll,69,9 34
+2023-07-23,Hungary,70,albon,69,8 31
+2023-07-23,Hungary,70,bottas,69,9 40
+2023-07-23,Hungary,70,ricciardo,69,18 29
+2023-07-23,Hungary,70,hulkenberg,69,16 38
+2023-07-23,Hungary,70,tsunoda,69,9 44
+2023-07-23,Hungary,70,zhou,69,10 38
+2023-07-23,Hungary,70,kevin_magnussen,69,14 41
+2023-07-23,Hungary,70,sargeant,67,13 34
+2023-07-23,Hungary,70,ocon,2,
+2023-07-23,Hungary,70,gasly,1,
+2024-03-02,Bahrain,57,max_verstappen,57,17 37
+2024-03-02,Bahrain,57,perez,57,12 36
+2024-03-02,Bahrain,57,sainz,57,14 35
+2024-03-02,Bahrain,57,leclerc,57,11 34
+2024-03-02,Bahrain,57,russell,57,11 31
+2024-03-02,Bahrain,57,norris,57,13 33
+2024-03-02,Bahrain,57,hamilton,57,12 33
+2024-03-02,Bahrain,57,piastri,57,12 34
+2024-03-02,Bahrain,57,alonso,57,15 41
+2024-03-02,Bahrain,57,stroll,57,9 27
+2024-03-02,Bahrain,57,zhou,56,9 28
+2024-03-02,Bahrain,57,kevin_magnussen,56,11 32
+2024-03-02,Bahrain,57,ricciardo,56,13 35
+2024-03-02,Bahrain,57,tsunoda,56,14 34
+2024-03-02,Bahrain,57,albon,56,15 36
+2024-03-02,Bahrain,57,hulkenberg,56,1 20 41
+2024-03-02,Bahrain,57,ocon,56,10 30
+2024-03-02,Bahrain,57,gasly,56,12 31 43
+2024-03-02,Bahrain,57,bottas,56,12 30
+2024-03-02,Bahrain,57,sargeant,55,10 28 40
+2024-07-21,Hungary,70,piastri,70,18 47
+2024-07-21,Hungary,70,norris,70,17 45
+2024-07-21,Hungary,70,hamilton,70,16 40
+2024-07-21,Hungary,70,leclerc,70,23 40
+2024-07-21,Hungary,70,max_verstappen,70,21 49
+2024-07-21,Hungary,70,sainz,70,21 47
+2024-07-21,Hungary,70,perez,70,28 47
+2024-07-21,Hungary,70,russell,70,33 53
+2024-07-21,Hungary,70,tsunoda,70,29
+2024-07-21,Hungary,70,stroll,70,14 45
+2024-07-21,Hungary,70,alonso,70,7 37
+2024-07-21,Hungary,70,ricciardo,69,7 28
+2024-07-21,Hungary,70,hulkenberg,69,2 29
+2024-07-21,Hungary,70,albon,69,6 29
+2024-07-21,Hungary,70,kevin_magnussen,69,6 34
+2024-07-21,Hungary,70,bottas,69,16 45
+2024-07-21,Hungary,70,sargeant,69,8 33 63
+2024-07-21,Hungary,70,ocon,69,6 30 64
+2024-07-21,Hungary,70,zhou,69,7 36
+2024-07-21,Hungary,70,gasly,33,28

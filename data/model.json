@@ -1,0 +1,59 @@
+{
+  "features": [
+    "stint_age",
+    "stint_age_squared",
+    "race_fraction",
+    "laps_remaining",
+    "stops_so_far",
+    "hungary"
+  ],
+  "weights": [
+    2.2993188270937712,
+    -0.8685619867964774,
+    2.443806290943028,
+    3.593728916924308,
+    -0.20530676363955946,
+    -1.533947512101908
+  ],
+  "bias": -2.845173944843092,
+  "mean": [
+    11.95675798052977,
+    228.1473851030111,
+    0.4745728368918673,
+    33.656780620330544,
+    1.43943853294091,
+    0.5457323975549015
+  ],
+  "scale": [
+    9.229481225835698,
+    328.643164269304,
+    0.2713126620772856,
+    17.791491502785526,
+    1.0259315835466691,
+    0.49790415524867637
+  ],
+  "threshold": 0.19,
+  "baseline_age": 12.0,
+  "train_rows": 8834,
+  "validation_rows": 2190,
+  "test_rows": 2364,
+  "prevalence": 0.103,
+  "model": {
+    "true_alerts": 168,
+    "false_alerts": 249,
+    "missed_windows": 76,
+    "correct_quiet": 1871,
+    "precision": 0.403,
+    "recall": 0.689,
+    "average_precision": 0.521
+  },
+  "baseline": {
+    "true_alerts": 173,
+    "false_alerts": 853,
+    "missed_windows": 71,
+    "correct_quiet": 1267,
+    "precision": 0.169,
+    "recall": 0.709,
+    "average_precision": 0.206
+  }
+}
