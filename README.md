@@ -42,7 +42,7 @@ The default explanation is calculated directly from the logistic model. It group
 | GET /api/engineer/{date}/{lap}/{driver}?question=... | Explanation grounded in the current lap |
 
 ## Source and credits
-The F1 dashboard shared at [willx.tech](https://willx.tech) inspired the domain choice. PitWindow's forecasting, evaluation, interface and replay implementation were written for this project. React and React DOM 18.3.1 are bundled under their MIT license in web/vendor. The UI requires no Node installation or external CDN.
+PitWindow's forecasting, evaluation, interface and replay implementation were written for this project. React and React DOM 18.3.1 are bundled under their MIT license in web/vendor. The UI requires no Node installation or external CDN.
 
 ## Publish
 Create an empty GitHub repository named **pitwindow**, then run these from this folder:
