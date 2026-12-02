@@ -1,9 +1,22 @@
 import json
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.staticfiles import StaticFiles
+from fastapi.responses import JSONResponse
+from pit_api import router as pit_router
+from providers import FeedError
+from raceweek import identity
 from engine import ROOT, FEATURES, load_races, observe, score
 
-app = FastAPI(title="PitWindow",version="1.0")
+app = FastAPI(title="PitWindow",version="2.0")
+app.include_router(pit_router)
+
+@app.exception_handler(FeedError)
+async def feed_error(_request, exc):
+    status = {"unknown":404, "invalid":422, "scheduled":409, "off_track":409,
+              "unpublished":404, "rate_limited":429, "access_required":403}.get(exc.kind,503)
+    headers = {"Retry-After":"60"} if status in (429,503) else None
+    return JSONResponse({"code":exc.kind, "detail":str(exc)},status_code=status,headers=headers)
+
 races = load_races()
 model = json.loads((ROOT/"data/model.json").read_text())
 
@@ -42,7 +55,7 @@ def replay(date:str,lap:int,driver:str|None=Query(None)):
         explanation = (f"At lap {lap}, {name.replace('_',' ')} has completed {x[0]} laps since the start or last stop. "
                        f"The largest contribution relative to the training average is {factor} "
                        f"({grouped[factor]:+.2f} log-odds).")
-        rows.append(dict(driver=name,age=x[0],stops=x[4],probability=round(probability,4) if active else None,
+        rows.append(dict(driver=name,person=identity(name, year=date[:4]),age=x[0],stops=x[4],probability=round(probability,4) if active else None,
                          alert=active and probability>=model["threshold"],verdict=verdict,explanation=explanation))
     return dict(lap=lap,track=race["track"],rows=sorted(rows,key=lambda r:-(r["probability"] or 0)))
 

@@ -1,0 +1,397 @@
+{
+  "source": "https://api.jolpi.ca/ergast/f1/2026/22/results/",
+  "as_of": "2026-12-01T20:15:25Z",
+  "season": "2026",
+  "round": "22",
+  "raceName": "Qatar Grand Prix",
+  "date": "2026-11-29",
+  "Results": [
+    {
+      "position": "1",
+      "number": "12",
+      "Driver": {
+        "driverId": "antonelli",
+        "givenName": "Andrea Kimi",
+        "familyName": "Antonelli",
+        "code": "ANT"
+      },
+      "Constructor": {
+        "name": "Mercedes"
+      },
+      "laps": "57",
+      "status": "Finished",
+      "Time": {
+        "time": "1:23:58.209"
+      }
+    },
+    {
+      "position": "2",
+      "number": "63",
+      "Driver": {
+        "driverId": "russell",
+        "givenName": "George",
+        "familyName": "Russell",
+        "code": "RUS"
+      },
+      "Constructor": {
+        "name": "Mercedes"
+      },
+      "laps": "57",
+      "status": "Finished",
+      "Time": {
+        "time": "+31.476"
+      }
+    },
+    {
+      "position": "3",
+      "number": "81",
+      "Driver": {
+        "driverId": "piastri",
+        "givenName": "Oscar",
+        "familyName": "Piastri",
+        "code": "PIA"
+      },
+      "Constructor": {
+        "name": "McLaren"
+      },
+      "laps": "57",
+      "status": "Finished",
+      "Time": {
+        "time": "+33.017"
+      }
+    },
+    {
+      "position": "4",
+      "number": "3",
+      "Driver": {
+        "driverId": "max_verstappen",
+        "givenName": "Max",
+        "familyName": "Verstappen",
+        "code": "VER"
+      },
+      "Constructor": {
+        "name": "Red Bull"
+      },
+      "laps": "57",
+      "status": "Finished",
+      "Time": {
+        "time": "+34.254"
+      }
+    },
+    {
+      "position": "5",
+      "number": "1",
+      "Driver": {
+        "driverId": "norris",
+        "givenName": "Lando",
+        "familyName": "Norris",
+        "code": "NOR"
+      },
+      "Constructor": {
+        "name": "McLaren"
+      },
+      "laps": "57",
+      "status": "Finished",
+      "Time": {
+        "time": "+39.131"
+      }
+    },
+    {
+      "position": "6",
+      "number": "44",
+      "Driver": {
+        "driverId": "hamilton",
+        "givenName": "Lewis",
+        "familyName": "Hamilton",
+        "code": "HAM"
+      },
+      "Constructor": {
+        "name": "Ferrari"
+      },
+      "laps": "57",
+      "status": "Finished",
+      "Time": {
+        "time": "+57.518"
+      }
+    },
+    {
+      "position": "7",
+      "number": "16",
+      "Driver": {
+        "driverId": "leclerc",
+        "givenName": "Charles",
+        "familyName": "Leclerc",
+        "code": "LEC"
+      },
+      "Constructor": {
+        "name": "Ferrari"
+      },
+      "laps": "57",
+      "status": "Finished",
+      "Time": {
+        "time": "+58.001"
+      }
+    },
+    {
+      "position": "8",
+      "number": "6",
+      "Driver": {
+        "driverId": "hadjar",
+        "givenName": "Isack",
+        "familyName": "Hadjar",
+        "code": "HAD"
+      },
+      "Constructor": {
+        "name": "Red Bull"
+      },
+      "laps": "57",
+      "status": "Finished",
+      "Time": {
+        "time": "+59.323"
+      }
+    },
+    {
+      "position": "9",
+      "number": "30",
+      "Driver": {
+        "driverId": "lawson",
+        "givenName": "Liam",
+        "familyName": "Lawson",
+        "code": "LAW"
+      },
+      "Constructor": {
+        "name": "RB F1 Team"
+      },
+      "laps": "56",
+      "status": "Lapped",
+      "Time": {
+        "time": "+22.479"
+      }
+    },
+    {
+      "position": "10",
+      "number": "5",
+      "Driver": {
+        "driverId": "bortoleto",
+        "givenName": "Gabriel",
+        "familyName": "Bortoleto",
+        "code": "BOR"
+      },
+      "Constructor": {
+        "name": "Audi"
+      },
+      "laps": "56",
+      "status": "Lapped",
+      "Time": {
+        "time": "+27.015"
+      }
+    },
+    {
+      "position": "11",
+      "number": "87",
+      "Driver": {
+        "driverId": "bearman",
+        "givenName": "Oliver",
+        "familyName": "Bearman",
+        "code": "BEA"
+      },
+      "Constructor": {
+        "name": "Haas F1 Team"
+      },
+      "laps": "56",
+      "status": "Lapped",
+      "Time": {
+        "time": "+29.410"
+      }
+    },
+    {
+      "position": "12",
+      "number": "27",
+      "Driver": {
+        "driverId": "hulkenberg",
+        "givenName": "Nico",
+        "familyName": "Hülkenberg",
+        "code": "HUL"
+      },
+      "Constructor": {
+        "name": "Audi"
+      },
+      "laps": "56",
+      "status": "Lapped",
+      "Time": {
+        "time": "+36.611"
+      }
+    },
+    {
+      "position": "13",
+      "number": "43",
+      "Driver": {
+        "driverId": "colapinto",
+        "givenName": "Franco",
+        "familyName": "Colapinto",
+        "code": "COL"
+      },
+      "Constructor": {
+        "name": "Alpine F1 Team"
+      },
+      "laps": "56",
+      "status": "Lapped",
+      "Time": {
+        "time": "+45.128"
+      }
+    },
+    {
+      "position": "14",
+      "number": "10",
+      "Driver": {
+        "driverId": "gasly",
+        "givenName": "Pierre",
+        "familyName": "Gasly",
+        "code": "GAS"
+      },
+      "Constructor": {
+        "name": "Alpine F1 Team"
+      },
+      "laps": "56",
+      "status": "Lapped",
+      "Time": {
+        "time": "+46.003"
+      }
+    },
+    {
+      "position": "15",
+      "number": "55",
+      "Driver": {
+        "driverId": "sainz",
+        "givenName": "Carlos",
+        "familyName": "Sainz",
+        "code": "SAI"
+      },
+      "Constructor": {
+        "name": "Williams"
+      },
+      "laps": "56",
+      "status": "Lapped",
+      "Time": {
+        "time": "+1:18.293"
+      }
+    },
+    {
+      "position": "16",
+      "number": "51",
+      "Driver": {
+        "driverId": "rafael_camara",
+        "givenName": "Rafael",
+        "familyName": "Camara",
+        "code": "CAM"
+      },
+      "Constructor": {
+        "name": "Haas F1 Team"
+      },
+      "laps": "56",
+      "status": "Lapped",
+      "Time": {
+        "time": "+1:35.662"
+      }
+    },
+    {
+      "position": "17",
+      "number": "23",
+      "Driver": {
+        "driverId": "albon",
+        "givenName": "Alexander",
+        "familyName": "Albon",
+        "code": "ALB"
+      },
+      "Constructor": {
+        "name": "Williams"
+      },
+      "laps": "55",
+      "status": "Lapped",
+      "Time": {
+        "time": "+16.844"
+      }
+    },
+    {
+      "position": "18",
+      "number": "11",
+      "Driver": {
+        "driverId": "perez",
+        "givenName": "Sergio",
+        "familyName": "Pérez",
+        "code": "PER"
+      },
+      "Constructor": {
+        "name": "Cadillac F1 Team"
+      },
+      "laps": "55",
+      "status": "Lapped",
+      "Time": {
+        "time": "+1:09.861"
+      }
+    },
+    {
+      "position": "19",
+      "number": "77",
+      "Driver": {
+        "driverId": "bottas",
+        "givenName": "Valtteri",
+        "familyName": "Bottas",
+        "code": "BOT"
+      },
+      "Constructor": {
+        "name": "Cadillac F1 Team"
+      },
+      "laps": "54",
+      "status": "Lapped",
+      "Time": {
+        "time": "+16.321"
+      }
+    },
+    {
+      "position": "20",
+      "number": "14",
+      "Driver": {
+        "driverId": "alonso",
+        "givenName": "Fernando",
+        "familyName": "Alonso",
+        "code": "ALO"
+      },
+      "Constructor": {
+        "name": "Aston Martin"
+      },
+      "laps": "34",
+      "status": "Retired"
+    },
+    {
+      "position": "21",
+      "number": "18",
+      "Driver": {
+        "driverId": "stroll",
+        "givenName": "Lance",
+        "familyName": "Stroll",
+        "code": "STR"
+      },
+      "Constructor": {
+        "name": "Aston Martin"
+      },
+      "laps": "25",
+      "status": "Retired"
+    },
+    {
+      "position": "22",
+      "number": "41",
+      "Driver": {
+        "driverId": "arvid_lindblad",
+        "givenName": "Arvid",
+        "familyName": "Lindblad",
+        "code": "LIN"
+      },
+      "Constructor": {
+        "name": "RB F1 Team"
+      },
+      "laps": "12",
+      "status": "Retired"
+    }
+  ]
+}
