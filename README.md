@@ -5,7 +5,7 @@ PitWindow is a Formula 1 race centre for tracking race weekends, comparing laps 
 ## Try it on Windows
 
 1. Extract the ZIP into its own folder. Open the folder containing `app.py`.
-2. Double-click **Start PitWindow.cmd**. The first launch creates a Python environment and installs the dependencies. Python 3.12 is recommended.
+2. Double-click **Start PitWindow.cmd**. The first launch creates a Python environment and installs the dependencies. Python 3.12 is recommended
 3. The race centre opens in your browser. Leave the terminal open while using it. Press **Ctrl+C** in that window to stop the server.
 
 Open **Telemetry → Featured laps**, pick Lando Norris or Max Verstappen, and press **Play**. Use the slider to inspect braking points and gear changes. Open **Calendar → 2026 → Qatar Grand Prix → Lap by lap** to see all the drivers crossing the line. Change the timezone at the top of the page to see session starts in your local time or UTC.
