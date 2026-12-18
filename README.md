@@ -1,6 +1,6 @@
 # PitWindow
 
-PitWindow is a Formula 1 race centre for tracking race weekends, comparing laps and exploring pit-stop forecasts. The React interface and FastAPI backend run together. The interviewer demo works between races and includes real onboard recordings from the Qatar Grand Prix.
+PitWindow is a Formula 1 race centre for tracking race weekends, comparing laps and exploring pit-stop forecasts. The React interface and FastAPI backend run together. The interviewer demo works between races and includes real onboard recordings from the Qatar Grand Prix
 
 ## Try it on Windows
 
